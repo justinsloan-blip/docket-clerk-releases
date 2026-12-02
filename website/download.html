@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download | Docket Clerk</title>
+  <meta name="description" content="Download Docket Clerk for Windows or Mac.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/logo-512.png">
+  <meta property="og:title" content="Download | Docket Clerk">
+  <meta property="og:description" content="Download Docket Clerk for Windows or Mac.">
+  <meta property="og:image" content="https://docketclerk.app/assets/logo-512.png">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo-mark.svg" alt="" width="36" height="36">Docket Clerk</a>
+      <nav aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/download" aria-current="page">Download</a>
+      <a href="/pricing">Pricing</a>
+      <a href="/faq">FAQ</a>
+      <a href="/support">Support</a>
+      <a class="btn small" href="https://buy.polar.sh/polar_cl_GS71W4JHgHm8Gh9hwCSB3KuKf8vpddZhDTTDJ0p3oTb">Buy a license</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <section class="page">
+      <div class="wrap">
+        <h1>Download Docket Clerk</h1>
+        <p>Download the app, install it, then enter the license key from your purchase email when the app asks for it. Don't have a key yet? <a href="/pricing">Buy a license</a>.</p>
+        <div class="actions">
+          <a class="btn" id="dl-win" href="https://github.com/justinsloan-blip/docket-clerk-releases/releases/latest">Download for Windows</a>
+          <a class="btn ghost" id="dl-mac" href="https://github.com/justinsloan-blip/docket-clerk-releases/releases/latest">Download for Mac</a>
+        </div>
+        <p class="muted" id="dl-version">All versions are listed on the <a href="https://github.com/justinsloan-blip/docket-clerk-releases/releases/latest">release page</a>.</p>
+
+        <h2>Windows</h2>
+        <ol>
+          <li>Run the <strong>Docket Clerk Setup</strong> file you downloaded and follow the installer.</li>
+          <li>Open Docket Clerk from the Start menu and paste in your license key.</li>
+          <li>Sign in to CourtNet and choose where your hearings and tasks should go.</li>
+        </ol>
+        <div class="note">
+          <p>If Windows shows <strong>"Windows protected your PC"</strong>, click <strong>More info</strong>, then <strong>Run anyway</strong>. Windows shows this for apps it hasn't seen often yet.</p>
+        </div>
+        <p class="muted">Requires Windows 10 or 11 (64-bit).</p>
+
+        <h2>Mac</h2>
+        <ol>
+          <li>Open the <strong>.dmg</strong> file you downloaded and drag Docket Clerk into Applications.</li>
+          <li>Open Docket Clerk from Applications and paste in your license key.</li>
+        </ol>
+        <div class="note">
+          <p>If your Mac says Docket Clerk <strong>can't be opened</strong> or <strong>is from an unidentified developer</strong>, open <strong>System Settings</strong>, go to <strong>Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong> next to Docket Clerk.</p>
+        </div>
+        <p class="muted">Works on Intel and Apple-silicon Macs.</p>
+
+        <h2>Updates</h2>
+        <p>Once installed, Docket Clerk checks for new versions on its own and installs them the next time you quit the app. You don't need to download it again.</p>
+
+        <h2>Before you start</h2>
+        <ul>
+          <li>Your own Kentucky CourtNet (KYeCourts) username and password.</li>
+          <li>An account with the calendar you want to use: MyCase, Microsoft Outlook, Google Calendar or Apple iCloud Calendar. Or use the import files instead.</li>
+          <li>An internet connection when checks run.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/support">Support</a><a href="mailto:support@docketclerk.app">support@docketclerk.app</a></p>
+        <p>Docket Clerk is an independent product. It is not affiliated with or endorsed by the Kentucky Court of Justice, the Administrative Office of the Courts, MyCase, Microsoft, Google or Apple.</p>
+      </div>
+      <p>&copy; <span id="yr">2026</span> Docket Clerk</p>
+    </div>
+  </footer>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+  <script>
+  // Point the buttons straight at the newest installer files. If GitHub can't be reached,
+  // the buttons keep linking to the release page, which lists the same files.
+  fetch('https://api.github.com/repos/justinsloan-blip/docket-clerk-releases/releases/latest')
+    .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+    .then(function (rel) {
+      var find = function (test) { return (rel.assets || []).filter(function (a) { return test(a.name); })[0]; };
+      var win = find(function (n) { return /Setup.*\.exe$/i.test(n); });
+      var mac = find(function (n) { return /\.dmg$/i.test(n); });
+      if (win) document.getElementById('dl-win').href = win.browser_download_url;
+      if (mac) document.getElementById('dl-mac').href = mac.browser_download_url;
+      var v = (rel.tag_name || rel.name || '').replace(/^v/, '');
+      if (v) document.getElementById('dl-version').textContent = 'Latest version: ' + v + '.';
+    })
+    .catch(function () {});
+  </script>
+</body>
+</html>
