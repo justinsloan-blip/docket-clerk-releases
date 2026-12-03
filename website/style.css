@@ -72,3 +72,18 @@ details p { margin: .6em 0 .2em; }
   nav { gap: 14px; }
 }
 .site-footer a { display: inline-block; overflow-wrap: anywhere; }
+
+/* user guide */
+.manual .lead-text { font-size: 1.15rem; color: var(--muted); }
+.toc { display: block; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 14px 22px; margin: 1.5em 0 2em; max-width: 46rem; }
+.toc p { margin: .2em 0 .4em; }
+.toc ol { margin: 0; padding-left: 1.4em; }
+.toc ol ol { list-style: lower-alpha; }
+.toc a { text-decoration: none; color: var(--navy); font-size: .97rem; }
+.toc a:hover { text-decoration: underline; }
+.manual h2 { scroll-margin-top: 16px; border-top: 1px solid var(--line); padding-top: 1.2em; }
+.manual h3 { scroll-margin-top: 16px; }
+.shot { margin: 1.2em 0 1.6em; max-width: 46rem; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+.shot figcaption { font-size: .92rem; color: var(--muted); margin-top: .5em; }
+code { background: var(--paper); padding: 1px 5px; border-radius: 4px; font-size: .92em; }

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>User guide | Docket Clerk</title>
+  <meta name="description" content="Step-by-step guide to setting up and using Docket Clerk, with pictures of every screen.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/logo-512.png">
+  <meta property="og:title" content="User guide | Docket Clerk">
+  <meta property="og:description" content="Step-by-step guide to setting up and using Docket Clerk, with pictures of every screen.">
+  <meta property="og:image" content="https://docketclerk.app/assets/logo-512.png">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo-mark.svg" alt="" width="36" height="36">Docket Clerk</a>
+      <nav aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/download">Download</a>
+      <a href="/pricing">Pricing</a>
+      <a href="/faq">FAQ</a>
+      <a href="/manual" aria-current="page">User guide</a>
+      <a href="/support">Support</a>
+      <a class="btn small" href="https://buy.polar.sh/polar_cl_GS71W4JHgHm8Gh9hwCSB3KuKf8vpddZhDTTDJ0p3oTb">Buy a license</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <section class="page">
+      <div class="wrap manual">
+        <h1>Docket Clerk user guide</h1>
+        <p class="lead-text">Everything you need to set up Docket Clerk and use each part of it, with a picture of every screen. If you get stuck, email <a href="mailto:support@docketclerk.app">support@docketclerk.app</a>.</p>
+        <p class="muted">The pictures use made-up cases and names. Your screens will show your own cases.</p>
+
+        <nav class="toc" aria-label="On this page">
+          <p><strong>On this page</strong></p>
+          <ol>
+            <li><a href="#before">Before you start</a></li>
+            <li><a href="#install">Install the app</a></li>
+            <li><a href="#license">Enter your license key</a></li>
+            <li><a href="#courtnet">Step 1: Sign in to CourtNet and pick cases</a></li>
+            <li><a href="#destinations">Step 2: Choose where results go</a>
+              <ol>
+                <li><a href="#mycase">MyCase</a></li>
+                <li><a href="#outlook">Outlook</a></li>
+                <li><a href="#google">Google Calendar and Tasks</a></li>
+                <li><a href="#icloud">Apple iCloud Calendar</a></li>
+                <li><a href="#files">Calendar and task files</a></li>
+              </ol>
+            </li>
+            <li><a href="#run">Step 3: Run a check and read the results</a></li>
+            <li><a href="#schedule">Set the schedule and CourtNet view limit</a></li>
+            <li><a href="#packets">Hearing packets</a></li>
+            <li><a href="#emails">Find related emails for a hearing</a></li>
+            <li><a href="#filing">File pleadings and emails in MyCase</a></li>
+            <li><a href="#license-settings">License, updates and past runs</a></li>
+            <li><a href="#troubleshooting">Testing and troubleshooting</a></li>
+            <li><a href="#help">Common questions</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="before">1. Before you start</h2>
+        <p>Have these ready. Setup takes about five minutes.</p>
+        <ul>
+          <li>Your <strong>license key</strong>. It is in the email you got when you subscribed. Lost it? Sign in to the <a href="https://polar.sh/docketclerk/portal">customer portal</a>.</li>
+          <li>Your <strong>Kentucky CourtNet (KYeCourts) username and password</strong>, the same ones you use at kcoj.kycourts.net.</li>
+          <li>A sign-in for <strong>where you want things to go</strong>: MyCase, Microsoft Outlook, Google, or Apple iCloud. For MyCase you also need a client ID and secret from MyCase (see <a href="#mycase">MyCase</a> below).</li>
+        </ul>
+        <div class="note"><p><strong>Keep the computer on.</strong> Docket Clerk runs on your own computer. Scheduled checks only happen while the computer is on and connected to the internet.</p></div>
+
+        <h2 id="install">2. Install the app</h2>
+        <p>Go to the <a href="/download">Download page</a> and pick Windows or Mac.</p>
+        <h3>Windows</h3>
+        <ol>
+          <li>Open the <strong>Docket Clerk Setup</strong> file you downloaded.</li>
+          <li>If Windows says <strong>"Windows protected your PC"</strong>, click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+          <li>When it finishes, open Docket Clerk from the Start menu.</li>
+        </ol>
+        <h3>Mac</h3>
+        <ol>
+          <li>Open the <strong>.dmg</strong> file and drag Docket Clerk into <strong>Applications</strong>.</li>
+          <li>Open it from Applications. If your Mac says it <strong>can't be opened</strong>, go to <strong>System Settings</strong>, then <strong>Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>.</li>
+        </ol>
+        <p>When you close the window, Docket Clerk keeps running in the <strong>system tray</strong> (bottom right on Windows) or the <strong>menu bar</strong> (top right on Mac) so the schedule keeps working. Click its icon to open it again, run a check, or quit.</p>
+
+        <h2 id="license">3. Enter your license key</h2>
+        <p>The first time you open Docket Clerk it asks for your license key.</p>
+        <ol>
+          <li>Copy the key from your purchase email.</li>
+          <li>Paste it into the <strong>License key</strong> box.</li>
+          <li>Click <strong>Activate</strong>. You'll see "Activated. Thank you!" and the app moves on to setup.</li>
+        </ol>
+        <figure class="shot"><img src="/assets/manual/01-license.webp" width="1140" height="1080" loading="lazy" alt="The license key screen, with a box for the key and an Activate button"><figcaption>The license key screen.</figcaption></figure>
+        <p>Each license works on <strong>two computers</strong>, such as your office PC and your laptop. To move it to a new computer, see <a href="#license-settings">License, updates and past runs</a>.</p>
+        <p>After activating, a welcome screen explains what Docket Clerk does. Click <strong>Get started</strong>.</p>
+        <figure class="shot"><img src="/assets/manual/02-welcome.webp" width="1140" height="1080" loading="lazy" alt="The welcome screen with a Get started button"><figcaption>The welcome screen. Click Get started.</figcaption></figure>
+
+        <h2 id="courtnet">4. Step 1: Sign in to CourtNet and pick cases</h2>
+        <ol>
+          <li>Type your CourtNet <strong>username</strong> and <strong>password</strong>.</li>
+          <li>Your name as CourtNet shows it (Last, First) usually fills in by itself. If not, type it in.</li>
+          <li>Click <strong>Sign in and find my cases</strong>. Docket Clerk lists every active case where you are attorney of record, with the next hearing if there is one.</li>
+          <li><strong>Untick</strong> any case you don't want tracked. Each tracked case uses one CourtNet view per check.</li>
+          <li>Click <strong>Continue</strong>.</li>
+        </ol>
+        <figure class="shot"><img src="/assets/manual/03-courtnet.webp" width="1140" height="1080" loading="lazy" alt="The CourtNet sign-in screen listing cases found for the attorney, each with a tick box"><figcaption>After you sign in, your cases are listed. Untick any you don't want tracked.</figcaption></figure>
+        <h3>Adding cases that aren't under your name</h3>
+        <p>Open <strong>Add cases that are not under my name</strong> under the list. Type one per line:</p>
+        <ul>
+          <li>a county and case number, like <code>FAYETTE 25-CI-01369</code>, or</li>
+          <li>another attorney's name (Last, First), for example a colleague whose cases you have taken over. Docket Clerk then tracks their cases too.</li>
+        </ul>
+        <div class="note"><p>Your CourtNet password is saved <strong>encrypted on this computer only</strong>. It is never sent to us.</p></div>
+
+        <h2 id="destinations">5. Step 2: Choose where results go</h2>
+        <p>Tick one or more places. New hearings and deadlines go on the calendar, and tasks (like "respond to this motion") go on the to-do list of each place you tick. When a box is ticked, its settings open underneath.</p>
+        <figure class="shot"><img src="/assets/manual/04-destinations.webp" width="1140" height="1080" loading="lazy" alt="The Where results go screen with tick boxes for MyCase, Outlook, Google, Apple iCloud Calendar and Files"><figcaption>Tick each place you want hearings and tasks to go.</figcaption></figure>
+        <p>When you're done, click <strong>Continue</strong> at the bottom. If something isn't connected yet, a red message tells you what is missing.</p>
+
+        <h3 id="mycase">MyCase</h3>
+        <p>Docket Clerk uses MyCase's official connection (the MyCase Open API). It comes with MyCase's <strong>Advanced</strong> plan. You set it up once:</p>
+        <ol>
+          <li>Your firm's MyCase admin asks <strong>MyCase support</strong> for API credentials (a <strong>client ID</strong> and a <strong>client secret</strong>), and gives them the <strong>return address</strong> shown in the app (it starts with <code>http://127.0.0.1</code>).</li>
+          <li>Tick <strong>MyCase</strong> and make sure <strong>Official API (recommended)</strong> is selected.</li>
+          <li>Paste the <strong>client ID</strong> and <strong>client secret</strong>.</li>
+          <li>Click <strong>Connect MyCase</strong>. MyCase's own sign-in page opens in your web browser. Sign in there and approve access.</li>
+          <li>Back in Docket Clerk you'll see <strong>Connected as</strong> your MyCase email and firm name.</li>
+        </ol>
+        <figure class="shot"><img src="/assets/manual/05-mycase.webp" width="1056" height="681" loading="lazy" alt="MyCase settings showing the client ID, client secret, Connect MyCase button and a Connected message"><figcaption>MyCase connected through the official API.</figcaption></figure>
+        <p>Docket Clerk never sees your MyCase password. Hearings are added to the matching case in MyCase's calendar, and tasks go to the matching case's tasks.</p>
+        <p class="muted">The <strong>Website sign-in (for testing)</strong> option signs in to the MyCase website with an email and password instead. It is only for testing. MyCase's terms don't allow automated use of its website, so use the official API for everyday work.</p>
+
+        <h3 id="outlook">Outlook (Microsoft 365)</h3>
+        <ol>
+          <li>Tick <strong>Outlook</strong> and click <strong>Connect Outlook</strong>.</li>
+          <li>The app shows a short code. Click the <strong>microsoft.com/devicelogin</strong> link, type the code, and sign in to your Microsoft account.</li>
+          <li>Back in Docket Clerk you'll see <strong>Connected as</strong> your email.</li>
+        </ol>
+        <p>Hearings go on your Outlook calendar and tasks go to <strong>Microsoft To Do</strong>, so they show on your phone too. No password is saved.</p>
+
+        <h3 id="google">Google Calendar and Google Tasks</h3>
+        <ol>
+          <li>Tick <strong>Google</strong>.</li>
+          <li>Leave <strong>Allow read-only Gmail access</strong> ticked if you want hearing packets to include related emails from Gmail (see <a href="#emails">related emails</a>). Untick it if not.</li>
+          <li>Click <strong>Connect Google</strong>. Your browser opens. Sign in to Google and allow access.</li>
+          <li>Tick the <strong>calendars</strong> and <strong>task lists</strong> you want to use, then click <strong>Save selection</strong>.</li>
+        </ol>
+        <figure class="shot"><img src="/assets/manual/06-google.webp" width="1056" height="627" loading="lazy" alt="Google settings with tick boxes for which calendars and task lists to use"><figcaption>After connecting Google, pick the calendars and task lists, then click Save selection.</figcaption></figure>
+        <p>Docket Clerk only adds events and tasks and, if you allow it, reads mail. It never sends, changes or deletes anything in your Google account.</p>
+
+        <h3 id="icloud">Apple iCloud Calendar</h3>
+        <p>This puts hearings in Apple Calendar on your Mac, iPhone and iPad. Apple needs an <strong>app-specific password</strong>, not your normal Apple ID password:</p>
+        <ol>
+          <li>Go to <a href="https://account.apple.com">account.apple.com</a>, sign in, open <strong>Sign-In and Security</strong>, then <strong>App-Specific Passwords</strong>. Make one called "Docket Clerk" and copy it.</li>
+          <li>In Docket Clerk, tick <strong>Apple iCloud Calendar (iCal)</strong>.</li>
+          <li>Type your <strong>Apple ID email</strong> and paste the <strong>app-specific password</strong>.</li>
+          <li>Click <strong>Connect calendar</strong>, tick the calendars to use, choose where tasks should go, and click <strong>Save selection</strong>.</li>
+        </ol>
+        <figure class="shot"><img src="/assets/manual/07-icloud.webp" width="1056" height="615" loading="lazy" alt="Apple iCloud Calendar settings with Apple ID email and app-specific password boxes"><figcaption>Apple iCloud Calendar settings.</figcaption></figure>
+        <p class="muted">Use a different calendar service that supports CalDAV (such as Fastmail)? Open <strong>Another calendar service (not iCloud)</strong> and enter its server address.</p>
+
+        <h3 id="files">Calendar and task files</h3>
+        <p>Tick <strong>Files</strong> if you'd rather import results yourself. Each check creates a calendar file (<code>.ics</code>) and a task list (<code>.csv</code>) that almost any calendar or spreadsheet can open. Links to the files appear after each run.</p>
+
+        <h2 id="run">6. Step 3: Run a check and read the results</h2>
+        <p>The <strong>Ready</strong> screen sums up your setup: how many cases are tracked, when they're checked, and where results go.</p>
+        <ul>
+          <li>Click <strong>Run check now</strong> any time you want to check right away. You don't have to wait for the schedule.</li>
+          <li>While it runs, a yellow box shows which case it is reading.</li>
+          <li>The <strong>first check</strong> reports the last 30 days of activity on each case. After that, each check reports only what changed.</li>
+        </ul>
+        <figure class="shot"><img src="/assets/manual/09-running.webp" width="1056" height="372" loading="lazy" alt="A check in progress, with a yellow box saying which case is being read"><figcaption>A check in progress.</figcaption></figure>
+        <p>When it finishes, a summary lists what it found and where it put it:</p>
+        <figure class="shot"><img src="/assets/manual/08-ready.webp" width="1140" height="1080" loading="lazy" alt="The Ready screen with a Run check now button and a summary of the last check"><figcaption>The summary after a check.</figcaption></figure>
+        <ul>
+          <li><strong>CALENDAR</strong> lines are hearings and deadlines added to your calendar.</li>
+          <li><strong>TASK</strong> lines are to-do items, with a due date and priority. For motions filed by the other side, Docket Clerk works out the response and reply deadlines under that court's local rules and adds them too.</li>
+          <li><strong>Added</strong> lists exactly what went into each place. <strong>Already there, skipped</strong> means it found the item from an earlier check and didn't add a duplicate.</li>
+          <li><strong>No change</strong> lists cases with nothing new.</li>
+          <li><strong>Problems</strong>, if shown, tells you anything that went wrong (for example, a case not found on CourtNet).</li>
+        </ul>
+        <div class="note"><p><strong>Always check suggested deadlines.</strong> Docket Clerk helps with calendaring. It does not replace your own review of the docket, and deadlines stay the attorney's responsibility.</p></div>
+
+        <h2 id="schedule">7. Set the schedule and CourtNet view limit</h2>
+        <p>Click <strong>Schedule and settings</strong> under the Ready screen to open the settings.</p>
+        <figure class="shot"><img src="/assets/manual/10-schedule.webp" width="1056" height="368" loading="lazy" alt="Schedule settings with day tick boxes, a time and a monthly CourtNet view limit"><figcaption>Choose the days, time and monthly view limit.</figcaption></figure>
+        <ul>
+          <li><strong>Check automatically while this computer is on</strong>: leave ticked for scheduled checks.</li>
+          <li><strong>Days and time</strong>: tick the days and set the time. The default is Tuesday and Friday at 7:55 AM.</li>
+          <li><strong>CourtNet view limit</strong>: every case Docket Clerk reads is one billable view on your CourtNet plan. Set this to your plan's monthly allowance and Docket Clerk will stop before going over. Use 0 for no limit. The app shows an estimate of views per month next to the Save button.</li>
+        </ul>
+        <p>Click <strong>Save</strong> (further down the settings) after any change.</p>
+
+        <h2 id="packets">8. Hearing packets</h2>
+        <p>The morning before each hearing, Docket Clerk can download the pleadings set to be heard into a folder, so everything is in one place when you walk into court.</p>
+        <figure class="shot"><img src="/assets/manual/11-packets.webp" width="1056" height="428" loading="lazy" alt="Hearing packet settings with a time and an option to also find related emails"><figcaption>Hearing packet settings.</figcaption></figure>
+        <ul>
+          <li>Tick <strong>At [time] the day before each hearing...</strong> and choose the time (8:00 AM by default).</li>
+          <li>Packets are saved in a <strong>Hearings</strong> folder on your Desktop, sorted by court, then case, then hearing date. The folder opens by itself when a packet is ready.</li>
+          <li>Each packet has a short text file listing what is set for the hearing.</li>
+          <li>To make packets for a certain day right now, pick the date next to <strong>Prepare packets now for</strong> and click the button.</li>
+        </ul>
+        <p class="muted">Each document downloaded from CourtNet counts as a billable image view on your CourtNet plan.</p>
+
+        <h2 id="emails">9. Find related emails for a hearing</h2>
+        <p>Docket Clerk can also gather emails about the case into an <strong>Emails</strong> folder inside each hearing packet. It looks back 120 days for emails that mention:</p>
+        <ul>
+          <li>the <strong>case number</strong> (it also catches forms like 25-CI-1234 or 25CI01234),</li>
+          <li>the <strong>MyCase matter name</strong>, or</li>
+          <li>the <strong>parties' last names</strong> from the case caption.</li>
+        </ul>
+        <p>The search runs on your computer. Emails are copied only into the hearing folder (and into MyCase if you choose to file them). Nothing is sent to us.</p>
+        <p>To turn it on, tick <strong>Also find related emails and save them in an Emails folder in each packet</strong>, then tell it where to look:</p>
+        <figure class="shot"><img src="/assets/manual/12-email-sources.webp" width="1056" height="1136" loading="lazy" alt="Email account settings listing connected accounts, a form to add an account with an app password, and folders of saved emails"><figcaption>Email accounts and saved email folders Docket Clerk can search.</figcaption></figure>
+        <h3>Email accounts</h3>
+        <ul>
+          <li><strong>Outlook / Microsoft 365</strong>: searched automatically once Outlook is connected in <a href="#outlook">Step 2</a>.</li>
+          <li><strong>Gmail</strong>: searched automatically if you connected Google with Gmail access allowed.</li>
+          <li><strong>Other accounts</strong> (Gmail, Yahoo, AOL, iCloud, Zoho, GoDaddy and others): open <strong>Add an email account</strong>, choose the service, enter your email address and an <strong>app password</strong>, and click <strong>Test and add</strong>. The app shows a link to where each service makes app passwords. (Gmail only offers app passwords when 2-Step Verification is on.)</li>
+        </ul>
+        <p>Docket Clerk only reads mail. It never changes anything or marks messages as read. Use <strong>Test</strong> next to an account to check it still works, or <strong>Remove</strong> to stop using it.</p>
+        <h3>Emails saved on this computer</h3>
+        <p>Docket Clerk can also search email you've saved: folders of <code>.eml</code> or <code>.msg</code> files, Outlook data files (<code>.pst</code>), Outlook for Mac exports (<code>.olm</code>), Apple Mail and Thunderbird. Click <strong>Add a folder...</strong> or <strong>Add a mail file...</strong>. If Docket Clerk spots a common mail location on your computer, it offers a button to add it. Only the folders and files you add are read.</p>
+
+        <h2 id="filing">10. File pleadings and emails in MyCase</h2>
+        <p>If you use MyCase, Docket Clerk can put each hearing packet into the MyCase case for you. Tick <strong>File each packet's pleadings in the MyCase case automatically...</strong> under <strong>Filing in MyCase</strong>.</p>
+        <figure class="shot"><img src="/assets/manual/13-filing-setting.webp" width="1056" height="404" loading="lazy" alt="The Filing in MyCase setting and the Prepare packets now button"><figcaption>Turn on filing into MyCase.</figcaption></figure>
+        <ul>
+          <li><strong>Pleadings</strong> from CourtNet are filed automatically, in a folder called <strong>Docket Clerk/Pleadings</strong> in the case.</li>
+          <li><strong>Emails</strong> are never filed without you. They wait in a list on the main screen for you to review.</li>
+          <li>Filed documents are <strong>not shared with clients</strong> unless someone at your firm shares them.</li>
+          <li>This needs the official MyCase connection (<a href="#mycase">see above</a>).</li>
+        </ul>
+        <h3>Reviewing emails before they're filed</h3>
+        <p>When there are emails to review, a yellow box called <strong>Emails waiting to be filed in MyCase</strong> appears at the top of the main screen.</p>
+        <figure class="shot"><img src="/assets/manual/14-filing.webp" width="1056" height="689" loading="lazy" alt="A list of emails waiting to be filed in MyCase, showing the case, the email and why it matched, with tick boxes"><figcaption>Tick the emails that belong in each case, then click File ticked emails in MyCase.</figcaption></figure>
+        <ol>
+          <li>Look at each row. <strong>Why it matched</strong> tells you how Docket Clerk connected the email to the case. Click the subject to open the email.</li>
+          <li>Emails that mention the <strong>case number</strong> or <strong>matter name</strong> are already ticked.</li>
+          <li>Emails that only match a <strong>party's name</strong> are shown in red and are <strong>not</strong> ticked, because a common last name can match another client's email. Tick one only if you've checked it belongs to this case.</li>
+          <li>Click <strong>File ticked emails in MyCase</strong>. They go into <strong>Docket Clerk/Emails</strong> in the case.</li>
+          <li>To clear emails that don't belong, tick them and click <strong>Don't file ticked emails</strong>.</li>
+        </ol>
+        <p>Nothing is filed until you click. If an email is already in MyCase, Docket Clerk skips it so you don't get duplicates.</p>
+
+        <h2 id="license-settings">11. License, updates and past runs</h2>
+        <figure class="shot"><img src="/assets/manual/15-license-updates.webp" width="1056" height="665" loading="lazy" alt="License status with Check license now, Manage subscription and Move to another computer buttons, then update status and a list of previous runs"><figcaption>License, updates and previous runs, near the bottom of the settings.</figcaption></figure>
+        <h3>License</h3>
+        <ul>
+          <li><strong>Check license now</strong>: confirms your subscription right away (for example, after you renew).</li>
+          <li><strong>Manage subscription</strong>: opens the customer portal to update your card, get receipts or cancel.</li>
+          <li><strong>Move to another computer</strong>: frees this computer's slot so you can use the key on a different one. Docket Clerk stops checking dockets here until a key is entered again. Your settings stay.</li>
+        </ul>
+        <p>Docket Clerk checks your license in the background. If it can't reach the license server (for example, no internet), it keeps working for 14 days and shows a yellow notice at the top.</p>
+        <h3>Updates</h3>
+        <p>New versions download by themselves. When one is ready, a blue bar at the top offers <strong>Restart and update</strong>. If you ignore it, the update installs the next time Docket Clerk restarts. Tick <strong>Get early updates</strong> only if you want to try test versions before everyone else.</p>
+        <h3>Previous runs</h3>
+        <p>Every check is listed with its date and how many calendar items and tasks it added. Click one to see its full summary.</p>
+
+        <h2 id="troubleshooting">12. Testing and troubleshooting</h2>
+        <p>At the bottom of the settings, open <strong>Advanced and troubleshooting</strong>.</p>
+        <figure class="shot"><img src="/assets/manual/16-advanced.webp" width="1056" height="903" loading="lazy" alt="Advanced settings with test buttons for each calendar, the log, saved screens and a button to remove saved sign-ins"><figcaption>Advanced and troubleshooting.</figcaption></figure>
+        <ul>
+          <li><strong>Test buttons</strong> add a test event and task to MyCase, Outlook, Google or iCloud so you can see the connection works. Delete the test items when you've seen them (the MyCase test removes its own).</li>
+          <li><strong>Log</strong> shows what Docket Clerk did, step by step. If you email support about a problem, copy this in.</li>
+          <li><strong>Show saved screens</strong> shows pictures Docket Clerk saved when a step failed. These help us see what went wrong.</li>
+          <li><strong>Show the CourtNet and MyCase windows while it runs</strong> lets you watch it work. Click Save after changing it.</li>
+          <li><strong>Remove all saved sign-ins</strong> deletes the passwords and connections saved on this computer and starts setup over. Your calendar entries and tasks are not touched.</li>
+        </ul>
+        <p>To change your CourtNet sign-in or which cases are tracked, or where results go, use the <strong>Change CourtNet sign-in or cases</strong> and <strong>Change where results go</strong> buttons in the settings.</p>
+
+        <h2 id="help">13. Common questions</h2>
+        <details><summary>A hearing didn't show up on my calendar.</summary><p>Click <strong>Run check now</strong> and read the summary. Check the case is ticked in Step 1 (use <strong>Change CourtNet sign-in or cases</strong>), and look for a <strong>Problems</strong> or <strong>Delivery problem</strong> line. For Google or iCloud, make sure at least one calendar is ticked and saved.</p></details>
+        <details><summary>The check stopped early because of my view limit.</summary><p>You reached the monthly CourtNet view limit you set. Raise it under <a href="#schedule">Schedule and settings</a>, or wait for your next CourtNet billing month.</p></details>
+        <details><summary>A check didn't run on schedule.</summary><p>The computer must be on, awake and online at check time, and Docket Clerk must be running (look for its icon in the system tray or menu bar). If you quit it, open it again from the Start menu or Applications.</p></details>
+        <details><summary>MyCase says the connection failed.</summary><p>Make sure the client ID and secret match what MyCase support sent, and that MyCase registered the same return address the app shows. Click <strong>Connect MyCase</strong> again and finish signing in on the MyCase page in your browser.</p></details>
+        <details><summary>An email account won't connect.</summary><p>Use an <strong>app password</strong> from your email provider, not your normal password. For Gmail, 2-Step Verification has to be on before Google offers app passwords.</p></details>
+        <details><summary>I changed my CourtNet password.</summary><p>Open <strong>Schedule and settings</strong>, click <strong>Change CourtNet sign-in or cases</strong>, and sign in with the new password.</p></details>
+        <details><summary>I got a new computer.</summary><p>On the old computer, click <strong>Move to another computer</strong>, then install Docket Clerk on the new one and enter your key. If the old computer is gone, email us and we'll reset it.</p></details>
+        <p style="margin-top:2em">Still stuck? See <a href="/support">Support</a> or email <a href="mailto:support@docketclerk.app">support@docketclerk.app</a>. Please never email us your passwords.</p>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/manual">User guide</a><a href="/support">Support</a><a href="mailto:support@docketclerk.app">support@docketclerk.app</a></p>
+        <p>Docket Clerk is an independent product. It is not affiliated with or endorsed by the Kentucky Court of Justice, the Administrative Office of the Courts, MyCase, Microsoft, Google or Apple.</p>
+      </div>
+      <p>&copy; <span id="yr">2026</span> Docket Clerk</p>
+    </div>
+  </footer>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
